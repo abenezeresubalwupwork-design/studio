@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "avatar-1",
+      "description": "User profile avatar",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "profile avatar"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Friend avatar",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "imageHint": "friend avatar"
+    },
+    {
+      "id": "avatar-3",
+      "description": "Friend avatar",
+      "imageUrl": "https://picsum.photos/seed/user3/100/100",
+      "imageHint": "friend avatar"
+    },
+    {
+      "id": "avatar-4",
+      "description": "Friend avatar",
+      "imageUrl": "https://picsum.photos/seed/user4/100/100",
+      "imageHint": "friend avatar"
+    }
+  ]
+}
